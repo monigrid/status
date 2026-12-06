@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T01:39:01.842Z",
+  "generatedAt": "2026-12-06T01:39:30.750Z",
   "checkIntervalMinutes": 15,
   "overall": {
     "state": "operational",
@@ -18,17 +18,17 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 275,
-      "checkedAt": "2026-12-06T01:39:01.843Z",
+      "latencyMs": 145,
+      "checkedAt": "2026-12-06T01:39:30.753Z",
       "uptime90dPct": 100,
       "days": [
         {
           "date": "2026-12-06",
-          "ok": 1,
+          "ok": 2,
           "degraded": 0,
           "down": 0,
-          "checks": 1,
-          "avgLatencyMs": 275
+          "checks": 2,
+          "avgLatencyMs": 210
         }
       ]
     },
@@ -41,17 +41,17 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 295,
-      "checkedAt": "2026-12-06T01:39:01.878Z",
+      "latencyMs": 105,
+      "checkedAt": "2026-12-06T01:39:30.795Z",
       "uptime90dPct": 100,
       "days": [
         {
           "date": "2026-12-06",
-          "ok": 1,
+          "ok": 2,
           "degraded": 0,
           "down": 0,
-          "checks": 1,
-          "avgLatencyMs": 295
+          "checks": 2,
+          "avgLatencyMs": 200
         }
       ]
     },
@@ -64,17 +64,17 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 294,
-      "checkedAt": "2026-12-06T01:39:01.879Z",
+      "latencyMs": 98,
+      "checkedAt": "2026-12-06T01:39:30.796Z",
       "uptime90dPct": 100,
       "days": [
         {
           "date": "2026-12-06",
-          "ok": 1,
+          "ok": 2,
           "degraded": 0,
           "down": 0,
-          "checks": 1,
-          "avgLatencyMs": 294
+          "checks": 2,
+          "avgLatencyMs": 196
         }
       ]
     }
