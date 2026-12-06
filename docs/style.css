@@ -707,8 +707,18 @@ a:hover {
 }
 
 @media (max-width: 640px) {
+  .header-inner {
+    flex-wrap: wrap;
+    min-height: auto;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    gap: 10px 16px;
+  }
+
   .header-nav {
-    gap: 12px;
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px 18px;
     font-size: 13px;
   }
 
