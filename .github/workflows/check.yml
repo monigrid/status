@@ -1,0 +1,53 @@
+name: Probe MoniGrid Status
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled]
+  issue_comment:
+    types: [created, edited, deleted]
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: status-probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit tests
+        run: node --test scripts/check.test.mjs
+
+      - name: Probe endpoints and sync incidents
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: node scripts/check.mjs
+
+      - name: Commit updated status data
+        run: |
+          if git diff --quiet docs/status.json docs/incidents.json; then
+            echo "No status changes to commit."
+            exit 0
+          fi
+          git config user.name "monigrid-status-bot"
+          git config user.email "support@monigrid.com"
+          git add docs/status.json docs/incidents.json
+          git commit -m "chore(status): update probe snapshot $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+          git push origin HEAD:main

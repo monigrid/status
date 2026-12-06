@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T01:39:01.842Z",
+  "checkIntervalMinutes": 15,
+  "overall": {
+    "state": "operational",
+    "label": "All Systems Operational",
+    "detail": "All monitored MoniGrid endpoints are responding normally."
+  },
+  "overallUptime90dPct": 100,
+  "services": [
+    {
+      "id": "web",
+      "name": "Web Application & Website",
+      "description": "Public landing pages, customer workspace, and authentication entrypoints.",
+      "url": "https://monigrid.com/",
+      "status": "operational",
+      "mode": "access_gate",
+      "note": "Edge & access gate reachable (pre-launch)",
+      "httpCode": 302,
+      "latencyMs": 275,
+      "checkedAt": "2026-12-06T01:39:01.843Z",
+      "uptime90dPct": 100,
+      "days": [
+        {
+          "date": "2026-12-06",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 275
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "name": "Monitoring API & Health",
+      "description": "REST API, monitor configuration endpoints, and backend readiness.",
+      "url": "https://monigrid.com/health/",
+      "status": "operational",
+      "mode": "access_gate",
+      "note": "Edge & access gate reachable (pre-launch)",
+      "httpCode": 302,
+      "latencyMs": 295,
+      "checkedAt": "2026-12-06T01:39:01.878Z",
+      "uptime90dPct": 100,
+      "days": [
+        {
+          "date": "2026-12-06",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 295
+        }
+      ]
+    },
+    {
+      "id": "docs",
+      "name": "Documentation & Developer Portal",
+      "description": "Quickstart guides, API reference, MCP docs, and webhook schemas.",
+      "url": "https://monigrid.com/docs/",
+      "status": "operational",
+      "mode": "access_gate",
+      "note": "Edge & access gate reachable (pre-launch)",
+      "httpCode": 302,
+      "latencyMs": 294,
+      "checkedAt": "2026-12-06T01:39:01.879Z",
+      "uptime90dPct": 100,
+      "days": [
+        {
+          "date": "2026-12-06",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 294
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MoniGrid Status — Live Service Availability</title>
+    <meta
+      name="description"
+      content="Independent real-time status, 90-day uptime history, and incident updates for MoniGrid web, API, and documentation services."
+    />
+    <meta name="theme-color" content="#0B1614" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./" aria-label="MoniGrid Status home">
+          <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="7" fill="#0F1C18" />
+            <rect x="6" y="6" width="6.5" height="6.5" rx="1.8" fill="#3A6356" />
+            <rect x="15.5" y="6" width="6.5" height="6.5" rx="1.8" fill="#34D399" />
+            <rect x="6" y="15.5" width="6.5" height="6.5" rx="1.8" fill="#3A6356" />
+            <rect x="15.5" y="15.5" width="6.5" height="6.5" rx="1.8" fill="#3A6356" />
+          </svg>
+          <span class="brand-name">MoniGrid</span>
+          <span class="brand-pill">Status</span>
+        </a>
+        <nav class="header-nav" aria-label="Primary links">
+          <a href="https://monigrid.com/" rel="noopener noreferrer">Website</a>
+          <a href="https://monigrid.com/docs/" rel="noopener noreferrer">Docs</a>
+          <a href="https://github.com/monigrid/status/issues?q=label%3Aincident" target="_blank" rel="noopener noreferrer">Incidents</a>
+          <a href="./status.json">JSON</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section id="overall-banner" class="hero-status state-loading" aria-live="polite">
+        <div class="hero-top">
+          <div class="hero-headline-group">
+            <span class="status-indicator" aria-hidden="true"></span>
+            <div>
+              <h1 id="overall-title">Checking MoniGrid systems…</h1>
+              <p id="overall-detail" class="hero-detail">Loading latest independent external probe telemetry.</p>
+            </div>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-metric">
+              <span class="meta-label">90-day availability</span>
+              <span id="overall-uptime" class="meta-value mono">—</span>
+            </div>
+            <div class="meta-metric">
+              <span class="meta-label">Last checked</span>
+              <span id="last-checked" class="meta-value mono">—</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <span id="probe-cadence" class="mono">External probes every 15 min · Hosted independently on GitHub Pages</span>
+          <button id="refresh-btn" type="button" class="refresh-btn">Refresh</button>
+        </div>
+      </section>
+
+      <section id="active-incidents-section" class="section" hidden>
+        <div class="section-head">
+          <h2>Active Incidents &amp; Maintenance</h2>
+        </div>
+        <div id="active-incidents-list" class="incident-list"></div>
+      </section>
+
+      <section class="section" aria-labelledby="services-heading">
+        <div class="section-head">
+          <h2 id="services-heading">Monitored Services</h2>
+          <span class="section-note mono">90-day daily uptime · UTC</span>
+        </div>
+        <div id="services-list" class="services-list">
+          <div class="service-skeleton" aria-hidden="true"></div>
+          <div class="service-skeleton" aria-hidden="true"></div>
+          <div class="service-skeleton" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="past-incidents-heading">
+        <div class="section-head">
+          <h2 id="past-incidents-heading">Incident History</h2>
+          <a
+            class="section-link"
+            href="https://github.com/monigrid/status/issues?q=label%3Aincident"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View all on GitHub →
+          </a>
+        </div>
+        <div id="past-incidents-list" class="incident-list">
+          <p class="empty-state">Loading incident history…</p>
+        </div>
+      </section>
+    </main>
+
+    <div id="bar-tooltip" class="bar-tooltip" role="tooltip" hidden></div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-note">
+          <strong>Independent status infrastructure.</strong>
+          Hosted on GitHub Pages outside MoniGrid’s application stack so updates remain accessible during an outage.
+        </div>
+        <div class="footer-links">
+          <a href="https://monigrid.com/" rel="noopener noreferrer">monigrid.com</a>
+          <a href="https://monigrid.com/terms/" rel="noopener noreferrer">Terms</a>
+          <a href="https://monigrid.com/privacy/" rel="noopener noreferrer">Privacy</a>
+          <a href="https://monigrid.com/security/" rel="noopener noreferrer">Security</a>
+          <a href="mailto:support@monigrid.com">support@monigrid.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
