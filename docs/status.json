@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:15:37.230Z",
+  "generatedAt": "2026-12-09T04:59:30.203Z",
   "checkIntervalMinutes": 15,
   "overall": {
     "state": "operational",
@@ -18,8 +18,8 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 152,
-      "checkedAt": "2026-12-08T20:15:37.232Z",
+      "latencyMs": 145,
+      "checkedAt": "2026-12-09T04:59:30.205Z",
       "uptime90dPct": 100,
       "days": [
         {
@@ -45,6 +45,14 @@
           "down": 0,
           "checks": 3,
           "avgLatencyMs": 211
+        },
+        {
+          "date": "2026-12-09",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 145
         }
       ]
     },
@@ -57,8 +65,8 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 125,
-      "checkedAt": "2026-12-08T20:15:37.263Z",
+      "latencyMs": 118,
+      "checkedAt": "2026-12-09T04:59:30.235Z",
       "uptime90dPct": 100,
       "days": [
         {
@@ -84,6 +92,14 @@
           "down": 0,
           "checks": 3,
           "avgLatencyMs": 160
+        },
+        {
+          "date": "2026-12-09",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 118
         }
       ]
     },
@@ -96,8 +112,8 @@
       "mode": "access_gate",
       "note": "Edge & access gate reachable (pre-launch)",
       "httpCode": 302,
-      "latencyMs": 154,
-      "checkedAt": "2026-12-08T20:15:37.264Z",
+      "latencyMs": 117,
+      "checkedAt": "2026-12-09T04:59:30.237Z",
       "uptime90dPct": 100,
       "days": [
         {
@@ -123,6 +139,14 @@
           "down": 0,
           "checks": 3,
           "avgLatencyMs": 172
+        },
+        {
+          "date": "2026-12-09",
+          "ok": 1,
+          "degraded": 0,
+          "down": 0,
+          "checks": 1,
+          "avgLatencyMs": 117
         }
       ]
     }
